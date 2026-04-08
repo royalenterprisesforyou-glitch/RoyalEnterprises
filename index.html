@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Enterprises | AC Service Experts</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{background:#f4f7fb;}
+
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('YOUR-BACKGROUND.jpg'); /* 🔥 Yaha hero background image daalna */
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+color:white;
+text-align:center;
+}
+
+header h1{font-size:48px;}
+
+.btn{
+padding:15px 30px;
+background:#0d6efd;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+section{padding:70px 20px;text-align:center;}
+
+.section-title{font-size:34px;color:#0d6efd;margin-bottom:40px;}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+overflow:hidden;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{padding:20px;}
+
+form{
+max-width:500px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+input,select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#0d6efd;
+color:white;
+border:none;
+border-radius:5px;
+}
+
+.call-btn{
+position:fixed;
+bottom:90px;
+right:20px;
+background:#0d6efd;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.whatsapp-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+footer{
+background:#0d6efd;
+color:white;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Royal Enterprises</h1>
+<p>Fast • Affordable • Trusted AC Service</p>
+<a href="#booking" class="btn">Book Service Now</a>
+</header>
+
+<section>
+<h2 class="section-title">Our AC Services</h2>
+
+<div class="services">
+
+<div class="card">
+<img src="AC.jpg"> <!-- 🔥 Yaha AC Service ka photo daalna -->
+<div class="card-content">
+<h3>AC Service</h3>
+<p>Complete deep cleaning and cooling performance check.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="GAS-CHARGING.jpg"> <!-- 🔥 Yaha Gas Charging ka photo daalna -->
+<div class="card-content">
+<h3>Gas Charging</h3>
+<p>Accurate gas refill for powerful cooling.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="PCB-REPAIR.jpg"> <!-- 🔥 Yaha PCB Repair ka photo daalna -->
+<div class="card-content">
+<h3>PCB Repair</h3>
+<p>Expert PCB board repair service.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="booking">
+<h2 class="section-title">Book AC Service</h2>
+
+<form onsubmit="sendToWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Customer Name" required>
+<input type="text" id="area" placeholder="Area" required>
+<input type="tel" id="mobile" placeholder="Mobile Number" required>
+
+<select id="service" required>
+<option value="">Select Service</option>
+<option>AC Service</option>
+<option>Gas Charging</option>
+<option>PCB Repair</option>
+</select>
+
+<button type="submit">Send Booking on WhatsApp</button>
+</form>
+</section>
+
+<a href="tel:8108972338" class="call-btn">Call Now</a>
+<a href="https://wa.me/918108972338" class="whatsapp-btn">WhatsApp</a>
+
+<footer>
+<h3>Royal Enterprises</h3>
+<p>📞 8108972338</p>
+</footer>
+
+<script>
+function sendToWhatsApp(){
+var name=document.getElementById("name").value;
+var area=document.getElementById("area").value;
+var mobile=document.getElementById("mobile").value;
+var service=document.getElementById("service").value;
+
+var url="https://wa.me/918108972338?text="
++"Name: "+name+"%0a"
++"Area: "+area+"%0a"
++"Mobile: "+mobile+"%0a"
++"Service: "+service;
+
+window.open(url,'_blank');
+}
+</script>
+
+</body>
+</html>
